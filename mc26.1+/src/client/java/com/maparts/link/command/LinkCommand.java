@@ -25,7 +25,7 @@ public final class LinkCommand {
     // silently downgrades to GET (dropping the body), which surfaces as a
     // confusing 405. Development runs the site locally with `wrangler dev`;
     // point this at the deployed origin for a release build.
-    public static final String BACKEND_URL = "https://6b-maparts.com";
+    public static final String BACKEND_URL = "https://6b-map.art";
 
     // Matches the website's polling cadence and its challenge TTL, so this
     // gives up right around when the server would report the link expired.
